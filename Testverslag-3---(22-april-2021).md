@@ -46,6 +46,8 @@ Hierbij focus ik op de 2 principes: ["Be inconsistent/innovative"](https://vasil
 
 **Feedback**  
 Zodra de website spreekt wordt het scherm blauw, zodra Roger kan kiezen hoort hij een geluidje en wordt het scherm groen. Als er wat mis gaat wordt het scherm rood. De website geeft ook weer welke optie er is gekozen en/of wat de website heeft opgevangen qua spraak.
+Ik heb hier een beetje gekeken naar ["Ignore conventions"](https://exclusive-design.vasilis.nl/), want "normaal" gezien zou je iets subtieler/anders laten zien dat iets aan het opnemen is, maar omdat het voor Roger lastig is om kleine hints of bewegende beelden te zien, heb ik gekozen voor hele achtergrond kleuren die veranderen.  
+<img src="https://user-images.githubusercontent.com/58043913/116540266-3a5e3c00-a8ea-11eb-9c15-e5e95f6055dd.png" width="400">
 
 Na heel wat gecodeerd te hebben heb ik een protoype neergezet waar hij met spraak en/of toetscombinaties kan door navigeren.
 
