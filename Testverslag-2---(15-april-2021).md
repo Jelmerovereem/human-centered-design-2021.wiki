@@ -14,7 +14,8 @@ Roger zou het dus fijn vinden als hij met spraak door een website zou kunnen gaa
 
 ## Wat ga ik nu doen?
 Ik kreeg gelukkig al ideeën voor een concept, dus die wilde ik gaan bekijken en er een uitwerken.  
-Ik had gekozen voor een audioboeken-website waar Roger volledig met spraak kan navigeren. Dit concept ging ik uitwerken.  
+Ik had gekozen voor een audioboeken-website waar Roger volledig met spraak kan navigeren. Dit concept ging ik uitwerken.
+Hierbij komt "Provide a unique experience" van de [exclusive design principles](https://vasilis.nl/nerd/exclusive-design-principles/) naar voren.  
 ![idea](https://media.giphy.com/media/l1KVaST85EIicDiLe/giphy.gif)  
 [Bron](https://media.giphy.com/media/l1KVaST85EIicDiLe/giphy.gif)
 
