@@ -1,5 +1,3 @@
-# Testverslag 1 - (8 april 2021)
-
 ## Wat ga ik testen?
 
 ## Welke verwachtingen heb ik?
