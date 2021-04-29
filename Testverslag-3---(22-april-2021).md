@@ -40,7 +40,8 @@ De navigatie lijkt erg op een keuzemenu als je met een klantenservice belt. Je k
 <i>Het boek is afgelopen. Bedankt voor het luisteren! Je wordt terug gestuurd naar het boek kiezen.</i>
 </details>
 
-Deze teksten heb ik een paar keer verbeterd en veranderd, maar ik heb ze uiteindelijk allemaal zelf opgenomen met mijn eigen stem en als audio bestanden opgeslagen.  
+Deze teksten heb ik een paar keer verbeterd en veranderd, maar ik heb ze uiteindelijk allemaal zelf opgenomen met mijn eigen stem en als audio bestanden opgeslagen.
+Hierbij focus ik op de 2 principes: ["Be inconsistent/innovative"](https://vasilis.nl/nerd/exclusive-design-principles/) & ["Add nonsense"](https://exclusive-design.vasilis.nl/).  
 ![mic drop](https://media.giphy.com/media/vIZ0U63Ig0uOI/giphy.gif)
 
 **Feedback**  
