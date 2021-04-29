@@ -40,7 +40,8 @@ De navigatie lijkt erg op een keuzemenu als je met een klantenservice belt. Je k
 <i>Het boek is afgelopen. Bedankt voor het luisteren! Je wordt terug gestuurd naar het boek kiezen.</i>
 </details>
 
-Deze teksten heb ik een paar keer verbeterd en veranderd, maar ik heb ze uiteindelijk allemaal zelf opgenomen met mijn eigen stem en als audio bestanden opgeslagen.
+Deze teksten heb ik een paar keer verbeterd en veranderd, maar ik heb ze uiteindelijk allemaal zelf opgenomen met mijn eigen stem en als audio bestanden opgeslagen.  
+![mic drop](https://media.giphy.com/media/vIZ0U63Ig0uOI/giphy.gif)
 
 **Feedback**  
 Zodra de website spreekt wordt het scherm blauw, zodra Roger kan kiezen hoort hij een geluidje en wordt het scherm groen. Als er wat mis gaat wordt het scherm rood. De website geeft ook weer welke optie er is gekozen en/of wat de website heeft opgevangen qua spraak.
@@ -58,8 +59,8 @@ De feedback die de website gaf vond hij fijn. De kleuren waren niet te fel en go
 
 ## Welke conclusies kan ik trekken?
 Roger vind het erg leuk als het een persoonlijke/menselijke ervaring heeft. Dit heb ik dus kunnen bereiken.  
-Alleen het spreken en toetscombinaties ging niet altijd lekker. Dus het zou fijn zijn als daar nog een back-up functie voor is.
-
+Alleen het spreken en toetscombinaties ging niet altijd lekker. Dus het zou fijn zijn als daar nog een back-up functie voor is.  
+![options](https://media.giphy.com/media/5t3POlVgm29ZiERRXT/giphy.gif)
 
 ## Wat ga ik nu doen?
 Ik ga ervoor zorgen dat Roger een extra optie krijgt naast het spreken en de toetscombinaties.
