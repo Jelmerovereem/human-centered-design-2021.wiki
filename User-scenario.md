@@ -8,4 +8,17 @@ Roger heeft _maculadegenaratie_, dit betekent dat de kegeltjes in je macula in j
 **Wat Roger ziet:**  
 <img src="https://i.ibb.co/b6VjqLv/Screenshot-2021-04-28-132928.jpg" width="500">
 
-Roger woont in Amsterdam en werkte bij de Rijksdienst voor Ondernemend Nederland als **adviseur duurzame energie**.
+Roger woont in Amsterdam en werkte bij de Rijksdienst voor Ondernemend Nederland als **adviseur duurzame energie**. Alleen door zijn aandoening is hij recent arbeidsongeschikt verklaard.
+
+## Wat heeft hij nodig?
+Het is een nachtmerrie om voor Roger door het web te navigeren. De meeste websites zijn niet toegankelijk of denken niet goed na over bepaalde kleuren etc. Voor Roger zou het heel fijn zijn als websites beter te navigeren zijn voor slechtziende mensen. Hij gebruikt nu een screenreader en een vergroter, alleen dat werkt niet altijd optimaal.
+
+## Concept voor Roger
+Het concept zou eigenlijk gericht moeten zijn op het visualiseren van data omdat Roger daar in zijn werk veel mee bezig was, maar omdat hij nu niet meer kan werken heb ik ervoor gekozen om dit los te laten en een andere richting op te gaan.
+Roger houdt wel van lezen, alleen dit gaat lastig. Audioboeken zijn al een goede oplossing, maar hoe kom je bij zo'n audioboek? Zijn die websites wel toegankelijk?
+
+## Uitdagingen
+De uitdagingen liggen vooral bij het navigeren, hoe kan een slechtziend persoon een website navigeren? Zeker omdat een website, voornamelijk de navigatie, visueel is ingesteld.
+
+## Context
+Waar gebruikt Roger zo'n concept? Ik ga ervan uit dat hij lekker rustig naar een audioboek wilt luisteren. Dus op de bank kan gaan chillen en zonder frustratie een audioboek kan zoeken en beluisteren. Hierdoor moet ik kleine pijnpuntjes proberen te vermijden, want die leveren snel frustraties op bij een gebruiker.
