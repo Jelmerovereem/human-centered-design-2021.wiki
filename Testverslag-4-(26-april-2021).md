@@ -5,7 +5,8 @@ Van vorige week heb ik als conclusie getrokken dat niet altijd alle opties goed 
 Ik verwacht dat Roger dit een fijne back-up vindt voor als de andere opties niet helemaal lekker werken.
 
 ## Hoe ging het testen?
-Het testen was weer een leerzaam moment. Hij vond het inderdaad een fijne back-up. Hij kwam nog wel met een heel goed punt. Stel je bent in een rumoerige ruimte of je microfoon is er gewoon niet, dan probeert de website wel op te nemen, dus een knop om spraak uit te zetten zou heel fijn zijn.
+Het testen was weer een leerzaam moment. Hij vond het inderdaad een fijne back-up. Hij kwam nog wel met een heel goed punt. Stel je bent in een rumoerige ruimte of je microfoon is er gewoon niet, dan probeert de website wel op te nemen, dus een knop om spraak uit te zetten zou heel fijn zijn.  
+![mute](https://media.giphy.com/media/t0iSe43jX8JH0Hb95a/giphy.gif)
 
 ## Welke conclusies kan ik trekken?
 Dat Roger het een fijne manier vind van navigeren en dat er zeker nog leuke en handige toepassingen op kunnen komen om zo de prototype en de ervaring te verbeteren.
