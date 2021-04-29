@@ -12,4 +12,5 @@ Het testen was weer een leerzaam moment. Hij vond het inderdaad een fijne back-u
 Dat Roger het een fijne manier vind van navigeren en dat er zeker nog leuke en handige toepassingen op kunnen komen om zo de prototype en de ervaring te verbeteren.
 
 ## Wat ga ik nu doen?
-Dit was de laatste test, waardoor ik niet perse door ga met dit project. Het kan zijn dat ik later dit weer wil oppakken en het laatste puntje feedback toe voeg. Ik heb er in iedergeval erg veel van geleerd en hoop dit mee te kunnen nemen in mijn carrière.
+Dit was de laatste test, waardoor ik niet perse door ga met dit project. Het kan zijn dat ik later dit weer wil oppakken en het laatste puntje feedback toe voeg. Ik heb er in iedergeval erg veel van geleerd en hoop dit mee te kunnen nemen in mijn carrière.  
+![future](https://media.giphy.com/media/ihHdW1IRUVQJ1P5g89/giphy.gif)
