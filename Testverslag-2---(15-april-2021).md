@@ -1,5 +1,7 @@
 ## Wat ga ik testen?
-Ik had nog steeds moeite met het concept gedeelte. Ik liep hier heel erg op vast, waardoor mijn motivatie laag werd en in een 'ontwerp-dipje' kwam. Ik heb daardoor voor eventjes mezelf losgemaakt van deze test en heb niet iets klaar kunnen maken voor deze week.
+Ik had nog steeds moeite met het concept gedeelte. Ik liep hier heel erg op vast, waardoor mijn motivatie laag werd en in een 'ontwerp-dipje' kwam. Ik heb daardoor voor eventjes mezelf losgemaakt van deze test en heb niet iets klaar kunnen maken voor deze week.  
+![motivation](https://media.giphy.com/media/ii2Brp8O0RS0SA3dVf/giphy.gif)  
+[Bron](https://media.giphy.com/media/ii2Brp8O0RS0SA3dVf/giphy.gif)
 
 ## Welke verwachtingen heb ik?
 Ik ben wel bij de testen geweest om toch inzichten te verkrijgen van andere mensen. Ik verwachtte dat ik hierdoor een push zou krijgen om toch een leuk en goed concept neer te zetten.
@@ -12,6 +14,8 @@ Roger zou het dus fijn vinden als hij met spraak door een website zou kunnen gaa
 
 ## Wat ga ik nu doen?
 Ik kreeg gelukkig al ideeën voor een concept, dus die wilde ik gaan bekijken en er een uitwerken.  
-Ik had gekozen voor een audioboeken-website waar Roger volledig met spraak kan navigeren. Dit concept ging ik uitwerken.
+Ik had gekozen voor een audioboeken-website waar Roger volledig met spraak kan navigeren. Dit concept ging ik uitwerken.  
+![idea](https://media.giphy.com/media/l1KVaST85EIicDiLe/giphy.gif)  
+[Bron](https://media.giphy.com/media/l1KVaST85EIicDiLe/giphy.gif)
 
 Ik moest ook even een nieuw tijdstip inplannen met Roger om toch de test in te halen. Want het is wel de bedoeling dat je 3x test.
