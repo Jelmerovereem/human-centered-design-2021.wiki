@@ -36,8 +36,10 @@ Om een grafiek toegankelijk te maken voor screenreaders is het goed om een tabel
 Ik verwacht dat de grafiek voor Roger in het algemeen wel opvalt, maar het lastig wordt om de labels en waarden af te lezen. Hierbij zou de screenreader van pas komen om de tabel-variant voor te lezen. Dan heeft Roger een idee welke steden een grotere populatie hebben dan andere steden. Omdat ik verwacht dat hij de grafiek in het algemeen wel redelijk kan zien, kan hij de verhoudingen tussen deze steden wel opvatten.
 
 ## Hoe ging het testen?
-Tijdens het testen had Roger verteld dat dark-modus erg fijn vond, daarom heb ik snel voordat ik aan de beurt was dark-modus toegevoegd. Dit vond hij erg fijn! Dat viel hem meteen op en zei dat dit fijn voor zijn ogen was.
+Tijdens het testen had Roger verteld dat dark-modus erg fijn vond, daarom heb ik snel voordat ik aan de beurt was dark-modus toegevoegd. Dit vond hij erg fijn! Dat viel hem meteen op en zei dat dit fijn voor zijn ogen was. Mijn verwachtingen klopte voor 50%, hij kon de grafiek redelijk goed opvatten door de kleuren en de grootte. Alleen de screenreader las niet helemaal goed de tabel op, waardoor het lastig was om de grafiek echt goed te begrijpen.
 
 ## Welke conclusies kan ik trekken?
+De conclusie die ik kon trekken is dat een screenreader heel lastig is om voor te ontwerpen. We kwamen tijdens het testen veel obstacels tegen omtrend de screenreader. Als ik hiermee verder wil gaan moet ik dat echt beter gaan uitzoeken.
 
 ## Wat ga ik nu doen?
+Roger vertelde dat hij arbeidsongeschikt was verklaard en dus niet meer werkte met data & grafieken etc. Hierdoor kwam ik een beetje in de knoop qua concept. Ik wil graag iets testen en maken waar Roger wat aan kan gaan hebben. Dus ik ging hierop brainstormen en nadenken om te kijken wat ik nu kon gaan doen qua concept.
